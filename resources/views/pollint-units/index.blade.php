@@ -1,5 +1,7 @@
 @extends('layout.app-layout')
 
+@section('title', 'Polling Units | Bincom Election Result System')
+
 @section('content')
 
 <div class="container">

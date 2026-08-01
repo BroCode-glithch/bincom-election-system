@@ -1,5 +1,7 @@
 @extends('layout.app-layout')
 
+@section('title', 'Create Polling Unit | Bincom Election Result System')
+
 @section('content')
 
 <h2>Add New Polling Unit Result</h2>

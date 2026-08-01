@@ -1,5 +1,7 @@
 @extends('layout.app-layout')
 
+@section('title', 'LGA Results | Bincom Election Result System')
+
 @section('content')
 
 <div class="card">

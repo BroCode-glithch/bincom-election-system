@@ -1,5 +1,7 @@
 @extends('layout.app-layout')
 
+@section('title', 'Home | Bincom Election Result System')
+
 @section('content')
 
 <div class="py-5 text-center">
